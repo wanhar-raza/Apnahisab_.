@@ -1,0 +1,44 @@
+{
+  "app": { "name": "ApnaHisab", "tagline": "Apna Hisab, Asaan Tareeqay Se", "loading": "Loading…" },
+  "common": { "or": "or", "back": "Back", "next": "Next", "skip": "Skip", "save": "Save", "cancel": "Cancel", "optional": "Optional", "comingSoon": "This screen is coming in the next step.", "language": "Language", "theme": "Theme", "light": "Light", "dark": "Dark", "required": "This field is required", "tryAgain": "Try again", "error": "Something went wrong. Please try again." },
+  "auth": {
+    "signupTitle": "Create your account", "signupSub": "Start keeping your hisab in minutes",
+    "loginTitle": "Welcome back", "loginSub": "Log in to see your hisab",
+    "fullName": "Full name", "email": "Email", "password": "Password", "confirmPassword": "Confirm password",
+    "newPassword": "New password", "acceptTerms": "I accept the terms and privacy policy",
+    "createAccount": "Create account", "login": "Log in", "google": "Continue with Google",
+    "haveAccount": "Already have an account?", "noAccount": "New to ApnaHisab?",
+    "forgot": "Forgot password?", "forgotTitle": "Reset your password", "forgotSub": "Enter your email and we will send you a reset link.",
+    "sendLink": "Send reset link", "linkSent": "Check your email. We sent a reset link to {email}.", "backToLogin": "Back to login",
+    "resetTitle": "Set a new password", "updatePassword": "Update password", "passwordUpdated": "Password updated. Please log in.",
+    "checkEmailTitle": "Confirm your email", "checkEmail": "We sent a confirmation link to {email}. Open it to activate your account, then log in.",
+    "showPassword": "Show password", "hidePassword": "Hide password",
+    "strength": { "weak": "Weak", "fair": "Fair", "good": "Good", "strong": "Strong" },
+    "err": { "nameRequired": "Please enter your name", "emailInvalid": "Please enter a valid email", "passwordShort": "Password must be at least 8 characters", "passwordsDiffer": "Passwords do not match", "termsRequired": "Please accept the terms", "emailUsed": "This email is already registered. Try logging in.", "wrongDetails": "Email or password is incorrect", "notConfirmed": "Please confirm your email first. Check your inbox.", "invalidLink": "This reset link is invalid or has expired. Request a new one." }
+  },
+  "onboarding": {
+    "panelTitle": "Let's set up your hisab", "panelSub": "Three quick steps and your business is ready.",
+    "step": "Step {n} of 3", "s1": "Business details", "s2": "Opening balance", "s3": "Ready",
+    "name": "Business name", "namePh": "e.g. Ali General Store", "type": "Business type", "typePh": "Choose a type",
+    "types": { "shop": "Shop", "online": "Online business", "services": "Services", "freelancer": "Freelancer", "wholesale": "Wholesale", "manufacturing": "Manufacturing", "food": "Food", "other": "Other" },
+    "phone": "Phone", "phonePh": "03XX XXXXXXX", "city": "City", "cityPh": "e.g. Lahore", "address": "Address", "logo": "Business logo", "uploadLogo": "Upload logo", "changeLogo": "Change",
+    "openingCash": "Opening cash in hand", "openingHint": "How much cash do you have right now? You can leave it at 0.",
+    "readyTitle": "Your business is ready", "readySub": "Here is a summary. You can change any of this later in Settings.",
+    "goDashboard": "Go to dashboard", "create": "Create business", "creating": "Creating…",
+    "nameRequired": "Business name is required", "amountInvalid": "Enter a valid amount (0 or more, up to 2 decimals)", "logoTooBig": "Logo must be an image under 10 MB",
+    "created": "Business created"
+  },
+  "nav": { "dashboard": "Dashboard", "notebook": "Notebook", "income": "Income", "expenses": "Expenses", "customers": "Customers", "suppliers": "Suppliers", "cash": "Cash", "transactions": "Transactions", "reports": "Reports", "assistant": "AI Assistant", "notifications": "Notifications", "settings": "Settings", "home": "Home", "more": "More", "logout": "Log out", "menu": "Menu" },
+  "shell": { "addBusiness": "Add new business", "switched": "Switched to {name}", "businesses": "Your businesses", "quickAdd": "Quick add", "addIncome": "Add income", "addExpense": "Add expense", "receivePayment": "Receive payment", "paySupplier": "Pay supplier", "speakNotebook": "Speak in Notebook", "toggleTheme": "Toggle theme", "account": "Account" },
+  "dashboard": {
+    "greeting": "Assalam o Alaikum, {name}", "periods": { "today": "Today", "week": "This week", "month": "This month", "year": "This year", "custom": "Custom range" },
+    "totalIncome": "Total Income", "totalExpenses": "Total Expenses", "netProfit": "Net Profit", "netLoss": "Net Loss", "cashBalance": "Cash Balance", "receivables": "Customer Receivables", "payables": "Supplier Payables",
+    "profitHint": "Profit is not the same as cash in hand", "vsPrev": "vs previous period",
+    "incomeVsExpense": "Income vs Expenses", "byCategory": "Expense by category", "profitTrend": "Profit trend", "noData": "No data yet",
+    "toReceive": "Customers to pay you", "toPay": "You need to pay", "noDues": "Nothing due. All clear!",
+    "recent": "Recent transactions", "viewAll": "View all", "noTransactions": "No transactions yet. Add your first income or expense.",
+    "quickActions": "Quick actions",
+    "getStarted": "Get started", "getStartedSub": "Finish these to get the most from ApnaHisab",
+    "gs": { "income": "Add first income", "expense": "Add first expense", "customer": "Add a customer", "mic": "Try the Notebook mic" }
+  }
+}

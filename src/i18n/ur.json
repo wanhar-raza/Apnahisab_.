@@ -1,0 +1,44 @@
+{
+  "app": { "name": "اپنا حساب", "tagline": "اپنا حساب، آسان طریقے سے", "loading": "لوڈ ہو رہا ہے…" },
+  "common": { "or": "یا", "back": "واپس", "next": "آگے", "skip": "چھوڑیں", "save": "محفوظ کریں", "cancel": "منسوخ", "optional": "اختیاری", "comingSoon": "یہ اسکرین اگلے مرحلے میں آئے گی۔", "language": "زبان", "theme": "تھیم", "light": "لائٹ", "dark": "ڈارک", "required": "یہ خانہ ضروری ہے", "tryAgain": "دوبارہ کوشش کریں", "error": "کچھ غلط ہو گیا۔ دوبارہ کوشش کریں۔" },
+  "auth": {
+    "signupTitle": "اپنا اکاؤنٹ بنائیں", "signupSub": "چند منٹ میں اپنا حساب رکھنا شروع کریں",
+    "loginTitle": "خوش آمدید", "loginSub": "اپنا حساب دیکھنے کے لیے لاگ اِن کریں",
+    "fullName": "پورا نام", "email": "ای میل", "password": "پاس ورڈ", "confirmPassword": "پاس ورڈ کی تصدیق",
+    "newPassword": "نیا پاس ورڈ", "acceptTerms": "میں شرائط اور پرائیویسی پالیسی قبول کرتا ہوں",
+    "createAccount": "اکاؤنٹ بنائیں", "login": "لاگ اِن", "google": "گوگل کے ساتھ جاری رکھیں",
+    "haveAccount": "پہلے سے اکاؤنٹ ہے؟", "noAccount": "اپنا حساب پر نئے ہیں؟",
+    "forgot": "پاس ورڈ بھول گئے؟", "forgotTitle": "پاس ورڈ ری سیٹ کریں", "forgotSub": "اپنی ای میل لکھیں، ہم آپ کو ری سیٹ لنک بھیجیں گے۔",
+    "sendLink": "ری سیٹ لنک بھیجیں", "linkSent": "اپنی ای میل دیکھیں۔ ہم نے {email} پر لنک بھیج دیا ہے۔", "backToLogin": "لاگ اِن پر واپس",
+    "resetTitle": "نیا پاس ورڈ رکھیں", "updatePassword": "پاس ورڈ اپڈیٹ کریں", "passwordUpdated": "پاس ورڈ اپڈیٹ ہو گیا۔ لاگ اِن کریں۔",
+    "checkEmailTitle": "اپنی ای میل کی تصدیق کریں", "checkEmail": "ہم نے {email} پر تصدیقی لنک بھیجا ہے۔ اسے کھول کر اکاؤنٹ فعال کریں، پھر لاگ اِن کریں۔",
+    "showPassword": "پاس ورڈ دکھائیں", "hidePassword": "پاس ورڈ چھپائیں",
+    "strength": { "weak": "کمزور", "fair": "ٹھیک", "good": "اچھا", "strong": "مضبوط" },
+    "err": { "nameRequired": "اپنا نام لکھیں", "emailInvalid": "درست ای میل لکھیں", "passwordShort": "پاس ورڈ کم از کم 8 حروف کا ہو", "passwordsDiffer": "دونوں پاس ورڈ ایک جیسے نہیں", "termsRequired": "شرائط قبول کریں", "emailUsed": "یہ ای میل پہلے سے رجسٹرڈ ہے۔ لاگ اِن کریں۔", "wrongDetails": "ای میل یا پاس ورڈ غلط ہے", "notConfirmed": "پہلے اپنی ای میل کی تصدیق کریں۔", "invalidLink": "یہ لنک غلط ہے یا ختم ہو چکا ہے۔ نیا لنک منگوائیں۔" }
+  },
+  "onboarding": {
+    "panelTitle": "آئیں اپنا حساب ترتیب دیں", "panelSub": "تین آسان مرحلے اور آپ کا کاروبار تیار۔",
+    "step": "مرحلہ {n} از 3", "s1": "کاروبار کی تفصیل", "s2": "ابتدائی رقم", "s3": "تیار",
+    "name": "کاروبار کا نام", "namePh": "مثلاً علی جنرل اسٹور", "type": "کاروبار کی قسم", "typePh": "قسم منتخب کریں",
+    "types": { "shop": "دکان", "online": "آن لائن کاروبار", "services": "سروسز", "freelancer": "فری لانسر", "wholesale": "ہول سیل", "manufacturing": "مینوفیکچرنگ", "food": "کھانا", "other": "دیگر" },
+    "phone": "فون", "phonePh": "03XX XXXXXXX", "city": "شہر", "cityPh": "مثلاً لاہور", "address": "پتہ", "logo": "کاروبار کا لوگو", "uploadLogo": "لوگو اپلوڈ کریں", "changeLogo": "تبدیل کریں",
+    "openingCash": "ہاتھ میں ابتدائی نقد رقم", "openingHint": "ابھی آپ کے پاس کتنی نقدی ہے؟ آپ 0 بھی رکھ سکتے ہیں۔",
+    "readyTitle": "آپ کا کاروبار تیار ہے", "readySub": "یہ خلاصہ ہے۔ آپ بعد میں سیٹنگز سے سب بدل سکتے ہیں۔",
+    "goDashboard": "ڈیش بورڈ پر جائیں", "create": "کاروبار بنائیں", "creating": "بن رہا ہے…",
+    "nameRequired": "کاروبار کا نام ضروری ہے", "amountInvalid": "درست رقم لکھیں (0 یا زیادہ، زیادہ سے زیادہ 2 اعشاریہ)", "logoTooBig": "لوگو 10 MB سے کم تصویر ہو",
+    "created": "کاروبار بن گیا"
+  },
+  "nav": { "dashboard": "ڈیش بورڈ", "notebook": "نوٹ بک", "income": "آمدنی", "expenses": "اخراجات", "customers": "گاہک", "suppliers": "سپلائرز", "cash": "نقد", "transactions": "لین دین", "reports": "رپورٹس", "assistant": "AI معاون", "notifications": "اطلاعات", "settings": "سیٹنگز", "home": "ہوم", "more": "مزید", "logout": "لاگ آؤٹ", "menu": "مینو" },
+  "shell": { "addBusiness": "نیا کاروبار شامل کریں", "switched": "{name} پر منتقل ہو گئے", "businesses": "آپ کے کاروبار", "quickAdd": "فوری اندراج", "addIncome": "آمدنی شامل کریں", "addExpense": "خرچہ شامل کریں", "receivePayment": "رقم وصول کریں", "paySupplier": "سپلائر کو ادائیگی", "speakNotebook": "نوٹ بک میں بولیں", "toggleTheme": "تھیم بدلیں", "account": "اکاؤنٹ" },
+  "dashboard": {
+    "greeting": "السلام علیکم، {name}", "periods": { "today": "آج", "week": "اس ہفتے", "month": "اس مہینے", "year": "اس سال", "custom": "اپنی تاریخیں" },
+    "totalIncome": "کل آمدنی", "totalExpenses": "کل اخراجات", "netProfit": "خالص منافع", "netLoss": "خالص نقصان", "cashBalance": "نقد بیلنس", "receivables": "گاہکوں سے وصولی", "payables": "سپلائرز کو ادائیگی",
+    "profitHint": "منافع اور ہاتھ میں نقدی ایک چیز نہیں", "vsPrev": "پچھلے عرصے کے مقابلے",
+    "incomeVsExpense": "آمدنی بمقابلہ اخراجات", "byCategory": "اخراجات بلحاظ قسم", "profitTrend": "منافع کا رجحان", "noData": "ابھی کوئی ڈیٹا نہیں",
+    "toReceive": "گاہک جنہوں نے پیسے دینے ہیں", "toPay": "آپ نے ادائیگی کرنی ہے", "noDues": "کچھ واجب نہیں۔ سب صاف!",
+    "recent": "حالیہ لین دین", "viewAll": "سب دیکھیں", "noTransactions": "ابھی کوئی لین دین نہیں۔ پہلی آمدنی یا خرچہ شامل کریں۔",
+    "quickActions": "فوری کام",
+    "getStarted": "شروع کریں", "getStartedSub": "اپنا حساب کا پورا فائدہ اٹھانے کے لیے یہ مکمل کریں",
+    "gs": { "income": "پہلی آمدنی شامل کریں", "expense": "پہلا خرچہ شامل کریں", "customer": "گاہک شامل کریں", "mic": "نوٹ بک مائیک آزمائیں" }
+  }
+}
