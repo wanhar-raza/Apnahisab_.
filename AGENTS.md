@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All UI text comes from `src/i18n/en.json` and `ur.json` via `useT()`; no hardcoded strings. Why: one-tap EN/Urdu switch.
+- Layout uses logical Tailwind classes (`ps-`, `ms-`, `start-`, `end-`), never left/right. Why: Urdu mirrors the layout.
+- Money is shown only through `formatPKR` in `src/lib/format.ts`. Why: one PKR format everywhere.
+- Signed-in screens live in `src/routes/_authenticated/_app/` and read the open business from `useCurrentBusiness()`; every query key includes its business id. Why: businesses are fully separate.
+- Brand files live in `public/brand`; colours and fonts are tokens in `src/styles.css`. Why: single design source.
