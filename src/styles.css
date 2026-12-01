@@ -88,7 +88,7 @@
 }
 
 :root {
-  --radius: 1.25rem;
+  --radius: 0.5rem;
   /* Emerald Luxe brand */
   --forest: oklch(0.376 0.077 168.9);
   --emerald: oklch(0.696 0.149 162.5);
@@ -181,12 +181,14 @@
   html[lang="ur"] body {
     font-family: "Noto Sans Arabic", var(--font-sans);
   }
-  html[lang="ur"] h1,
-  html[lang="ur"] h2,
-  html[lang="ur"] h3 {
-    font-family: var(--font-urdu);
-    line-height: 1.9;
-  }
+}
+
+/* Unlayered so it beats Tailwind's text-size line-heights: Nastaliq needs tall lines. */
+html[lang="ur"] h1,
+html[lang="ur"] h2,
+html[lang="ur"] h3 {
+  font-family: var(--font-urdu);
+  line-height: 2.1;
 }
 
 @utility bg-gradient-primary {

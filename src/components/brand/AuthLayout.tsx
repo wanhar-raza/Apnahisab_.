@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { BrandBlobs, Logo } from "./Logo";
 import { LangToggle, ThemeToggle } from "./PrefToggles";
 
-export function AuthLayout({ title, subtitle, children }: { title: string; subtitle?: string; children: ReactNode }) {
+export function AuthLayout({ title, subtitle, children }: { title: string; subtitle?: string | undefined; children: ReactNode }) {
   return (
     <div className="relative flex min-h-screen items-center justify-center overflow-hidden bg-background px-4 py-10">
       <BrandBlobs />
