@@ -35,3 +35,5 @@ use the editor.
 - Money is shown only through `formatPKR` in `src/lib/format.ts`. Why: one PKR format everywhere.
 - Signed-in screens live in `src/routes/_authenticated/_app/` and read the open business from `useCurrentBusiness()`; every query key includes its business id. Why: businesses are fully separate.
 - Brand files live in `public/brand`; colours and fonts are tokens in `src/styles.css`. Why: single design source.
+- Balances, cash and badges are computed only by the pure functions in `src/lib/ledger.ts` from `useLedger()` data (`src/lib/ledger-data.ts`). Why: one source of truth that always reconciles.
+- List filters, search and page live in the URL through `validateListSearch` (`src/lib/quick-add.ts`). Why: shareable, back-button friendly lists.

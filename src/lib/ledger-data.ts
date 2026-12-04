@@ -46,22 +46,22 @@ const fetchers = {
 };
 
 const EMPTY: never[] = [];
-function usePart<K extends keyof typeof fetchers>(key: K, businessId: string) {
-  return useQuery({ queryKey: ["ledger", businessId, key], queryFn: () => fetchers[key](businessId) as ReturnType<(typeof fetchers)[K]> });
+function usePart<T>(key: string, businessId: string, fn: (b: string) => Promise<T>) {
+  return useQuery({ queryKey: ["ledger", businessId, key], queryFn: () => fn(businessId) });
 }
 
 /** Every record of the open business. Lists, balances and badges are all worked out from this one copy. */
 export function useLedger() {
   const { business } = useCurrentBusiness();
   const b = business.id;
-  const incomes = usePart("incomes", b);
-  const expenses = usePart("expenses", b);
-  const customerPayments = usePart("customerPayments", b);
-  const supplierPayments = usePart("supplierPayments", b);
-  const adjustments = usePart("adjustments", b);
-  const customers = usePart("customers", b);
-  const suppliers = usePart("suppliers", b);
-  const categories = usePart("categories", b);
+  const incomes = usePart("incomes", b, fetchers.incomes);
+  const expenses = usePart("expenses", b, fetchers.expenses);
+  const customerPayments = usePart("customerPayments", b, fetchers.customerPayments);
+  const supplierPayments = usePart("supplierPayments", b, fetchers.supplierPayments);
+  const adjustments = usePart("adjustments", b, fetchers.adjustments);
+  const customers = usePart("customers", b, fetchers.customers);
+  const suppliers = usePart("suppliers", b, fetchers.suppliers);
+  const categories = usePart("categories", b, fetchers.categories);
   const parts = [incomes, expenses, customerPayments, supplierPayments, adjustments, customers, suppliers, categories];
   const data: LedgerData = useMemo(
     () => ({ incomes: incomes.data ?? EMPTY, expenses: expenses.data ?? EMPTY, customerPayments: customerPayments.data ?? EMPTY, supplierPayments: supplierPayments.data ?? EMPTY, adjustments: adjustments.data ?? EMPTY }),
