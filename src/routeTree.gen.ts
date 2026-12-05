@@ -17,14 +17,12 @@ import { Route as ResetRouteImport } from './routes/reset'
 import { Route as SignupRouteImport } from './routes/signup'
 import { Route as AuthenticatedAppRouteRouteImport } from './routes/_authenticated/_app/route'
 import { Route as AuthenticatedOnboardingRouteImport } from './routes/_authenticated/onboarding'
-import { Route as AuthenticatedAppAssistantRouteImport } from './routes/_authenticated/_app/assistant'
 import { Route as AuthenticatedAppCashRouteImport } from './routes/_authenticated/_app/cash'
 import { Route as AuthenticatedAppCustomersRouteImport } from './routes/_authenticated/_app/customers'
 import { Route as AuthenticatedAppDashboardRouteImport } from './routes/_authenticated/_app/dashboard'
 import { Route as AuthenticatedAppExpensesRouteImport } from './routes/_authenticated/_app/expenses'
 import { Route as AuthenticatedAppIncomeRouteImport } from './routes/_authenticated/_app/income'
 import { Route as AuthenticatedAppNotebookRouteImport } from './routes/_authenticated/_app/notebook'
-import { Route as AuthenticatedAppNotificationsRouteImport } from './routes/_authenticated/_app/notifications'
 import { Route as AuthenticatedAppReportsRouteImport } from './routes/_authenticated/_app/reports'
 import { Route as AuthenticatedAppSettingsRouteImport } from './routes/_authenticated/_app/settings'
 import { Route as AuthenticatedAppSuppliersRouteImport } from './routes/_authenticated/_app/suppliers'
@@ -68,12 +66,6 @@ const AuthenticatedOnboardingRoute = AuthenticatedOnboardingRouteImport.update({
   path: '/onboarding',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
-const AuthenticatedAppAssistantRoute =
-  AuthenticatedAppAssistantRouteImport.update({
-    id: '/assistant',
-    path: '/assistant',
-    getParentRoute: () => AuthenticatedAppRouteRoute,
-  } as any)
 const AuthenticatedAppCashRoute = AuthenticatedAppCashRouteImport.update({
   id: '/cash',
   path: '/cash',
@@ -108,12 +100,6 @@ const AuthenticatedAppNotebookRoute =
     path: '/notebook',
     getParentRoute: () => AuthenticatedAppRouteRoute,
   } as any)
-const AuthenticatedAppNotificationsRoute =
-  AuthenticatedAppNotificationsRouteImport.update({
-    id: '/notifications',
-    path: '/notifications',
-    getParentRoute: () => AuthenticatedAppRouteRoute,
-  } as any)
 const AuthenticatedAppReportsRoute = AuthenticatedAppReportsRouteImport.update({
   id: '/reports',
   path: '/reports',
@@ -145,14 +131,12 @@ export interface FileRoutesByFullPath {
   '/reset': typeof ResetRoute
   '/signup': typeof SignupRoute
   '/onboarding': typeof AuthenticatedOnboardingRoute
-  '/assistant': typeof AuthenticatedAppAssistantRoute
   '/cash': typeof AuthenticatedAppCashRoute
   '/customers': typeof AuthenticatedAppCustomersRoute
   '/dashboard': typeof AuthenticatedAppDashboardRoute
   '/expenses': typeof AuthenticatedAppExpensesRoute
   '/income': typeof AuthenticatedAppIncomeRoute
   '/notebook': typeof AuthenticatedAppNotebookRoute
-  '/notifications': typeof AuthenticatedAppNotificationsRoute
   '/reports': typeof AuthenticatedAppReportsRoute
   '/settings': typeof AuthenticatedAppSettingsRoute
   '/suppliers': typeof AuthenticatedAppSuppliersRoute
@@ -165,14 +149,12 @@ export interface FileRoutesByTo {
   '/reset': typeof ResetRoute
   '/signup': typeof SignupRoute
   '/onboarding': typeof AuthenticatedOnboardingRoute
-  '/assistant': typeof AuthenticatedAppAssistantRoute
   '/cash': typeof AuthenticatedAppCashRoute
   '/customers': typeof AuthenticatedAppCustomersRoute
   '/dashboard': typeof AuthenticatedAppDashboardRoute
   '/expenses': typeof AuthenticatedAppExpensesRoute
   '/income': typeof AuthenticatedAppIncomeRoute
   '/notebook': typeof AuthenticatedAppNotebookRoute
-  '/notifications': typeof AuthenticatedAppNotificationsRoute
   '/reports': typeof AuthenticatedAppReportsRoute
   '/settings': typeof AuthenticatedAppSettingsRoute
   '/suppliers': typeof AuthenticatedAppSuppliersRoute
@@ -188,14 +170,12 @@ export interface FileRoutesById {
   '/signup': typeof SignupRoute
   '/_authenticated/_app': typeof AuthenticatedAppRouteRouteWithChildren
   '/_authenticated/onboarding': typeof AuthenticatedOnboardingRoute
-  '/_authenticated/_app/assistant': typeof AuthenticatedAppAssistantRoute
   '/_authenticated/_app/cash': typeof AuthenticatedAppCashRoute
   '/_authenticated/_app/customers': typeof AuthenticatedAppCustomersRoute
   '/_authenticated/_app/dashboard': typeof AuthenticatedAppDashboardRoute
   '/_authenticated/_app/expenses': typeof AuthenticatedAppExpensesRoute
   '/_authenticated/_app/income': typeof AuthenticatedAppIncomeRoute
   '/_authenticated/_app/notebook': typeof AuthenticatedAppNotebookRoute
-  '/_authenticated/_app/notifications': typeof AuthenticatedAppNotificationsRoute
   '/_authenticated/_app/reports': typeof AuthenticatedAppReportsRoute
   '/_authenticated/_app/settings': typeof AuthenticatedAppSettingsRoute
   '/_authenticated/_app/suppliers': typeof AuthenticatedAppSuppliersRoute
@@ -210,14 +190,12 @@ export interface FileRouteTypes {
     | '/reset'
     | '/signup'
     | '/onboarding'
-    | '/assistant'
     | '/cash'
     | '/customers'
     | '/dashboard'
     | '/expenses'
     | '/income'
     | '/notebook'
-    | '/notifications'
     | '/reports'
     | '/settings'
     | '/suppliers'
@@ -230,14 +208,12 @@ export interface FileRouteTypes {
     | '/reset'
     | '/signup'
     | '/onboarding'
-    | '/assistant'
     | '/cash'
     | '/customers'
     | '/dashboard'
     | '/expenses'
     | '/income'
     | '/notebook'
-    | '/notifications'
     | '/reports'
     | '/settings'
     | '/suppliers'
@@ -252,14 +228,12 @@ export interface FileRouteTypes {
     | '/signup'
     | '/_authenticated/_app'
     | '/_authenticated/onboarding'
-    | '/_authenticated/_app/assistant'
     | '/_authenticated/_app/cash'
     | '/_authenticated/_app/customers'
     | '/_authenticated/_app/dashboard'
     | '/_authenticated/_app/expenses'
     | '/_authenticated/_app/income'
     | '/_authenticated/_app/notebook'
-    | '/_authenticated/_app/notifications'
     | '/_authenticated/_app/reports'
     | '/_authenticated/_app/settings'
     | '/_authenticated/_app/suppliers'
@@ -333,13 +307,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedOnboardingRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/_app/assistant': {
-      id: '/_authenticated/_app/assistant'
-      path: '/assistant'
-      fullPath: '/assistant'
-      preLoaderRoute: typeof AuthenticatedAppAssistantRouteImport
-      parentRoute: typeof AuthenticatedAppRouteRoute
-    }
     '/_authenticated/_app/cash': {
       id: '/_authenticated/_app/cash'
       path: '/cash'
@@ -382,13 +349,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedAppNotebookRouteImport
       parentRoute: typeof AuthenticatedAppRouteRoute
     }
-    '/_authenticated/_app/notifications': {
-      id: '/_authenticated/_app/notifications'
-      path: '/notifications'
-      fullPath: '/notifications'
-      preLoaderRoute: typeof AuthenticatedAppNotificationsRouteImport
-      parentRoute: typeof AuthenticatedAppRouteRoute
-    }
     '/_authenticated/_app/reports': {
       id: '/_authenticated/_app/reports'
       path: '/reports'
@@ -421,14 +381,12 @@ declare module '@tanstack/react-router' {
 }
 
 interface AuthenticatedAppRouteRouteChildren {
-  AuthenticatedAppAssistantRoute: typeof AuthenticatedAppAssistantRoute
   AuthenticatedAppCashRoute: typeof AuthenticatedAppCashRoute
   AuthenticatedAppCustomersRoute: typeof AuthenticatedAppCustomersRoute
   AuthenticatedAppDashboardRoute: typeof AuthenticatedAppDashboardRoute
   AuthenticatedAppExpensesRoute: typeof AuthenticatedAppExpensesRoute
   AuthenticatedAppIncomeRoute: typeof AuthenticatedAppIncomeRoute
   AuthenticatedAppNotebookRoute: typeof AuthenticatedAppNotebookRoute
-  AuthenticatedAppNotificationsRoute: typeof AuthenticatedAppNotificationsRoute
   AuthenticatedAppReportsRoute: typeof AuthenticatedAppReportsRoute
   AuthenticatedAppSettingsRoute: typeof AuthenticatedAppSettingsRoute
   AuthenticatedAppSuppliersRoute: typeof AuthenticatedAppSuppliersRoute
@@ -436,14 +394,12 @@ interface AuthenticatedAppRouteRouteChildren {
 }
 
 const AuthenticatedAppRouteRouteChildren: AuthenticatedAppRouteRouteChildren = {
-  AuthenticatedAppAssistantRoute: AuthenticatedAppAssistantRoute,
   AuthenticatedAppCashRoute: AuthenticatedAppCashRoute,
   AuthenticatedAppCustomersRoute: AuthenticatedAppCustomersRoute,
   AuthenticatedAppDashboardRoute: AuthenticatedAppDashboardRoute,
   AuthenticatedAppExpensesRoute: AuthenticatedAppExpensesRoute,
   AuthenticatedAppIncomeRoute: AuthenticatedAppIncomeRoute,
   AuthenticatedAppNotebookRoute: AuthenticatedAppNotebookRoute,
-  AuthenticatedAppNotificationsRoute: AuthenticatedAppNotificationsRoute,
   AuthenticatedAppReportsRoute: AuthenticatedAppReportsRoute,
   AuthenticatedAppSettingsRoute: AuthenticatedAppSettingsRoute,
   AuthenticatedAppSuppliersRoute: AuthenticatedAppSuppliersRoute,
