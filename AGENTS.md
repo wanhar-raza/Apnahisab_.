@@ -37,3 +37,5 @@ use the editor.
 - Brand files live in `public/brand`; colours and fonts are tokens in `src/styles.css`. Why: single design source.
 - Balances, cash and badges are computed only by the pure functions in `src/lib/ledger.ts` from `useLedger()` data (`src/lib/ledger-data.ts`). Why: one source of truth that always reconciles.
 - List filters, search and page live in the URL through `validateListSearch` (`src/lib/quick-add.ts`). Why: shareable, back-button friendly lists.
+- Notebook AI lives in the server-only `src/server/notebook.ts` module with authenticated RPCs and handler-local SDK imports; future UI must call client-safe wrappers outside `src/server/`. Why: keep AI credentials and inference out of client bundles.
+- Notebook AI sends only caller-supplied audio/text and the date reference, never ledger/customer queries; outputs are validated drafts, not persisted records. Why: protect business privacy and prevent unreviewed accounting changes.

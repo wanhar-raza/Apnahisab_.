@@ -1,5 +1,9 @@
 # Roadmap
 
+## Notebook server functions
+- [x] Authenticated Roman Urdu audio transcription and validated entry extraction
+- [x] Confirm compilation; no screens, schema changes, or tests
+
 ## Step 2
 - [x] Hisab rules, data hooks, forms, history log (done)
 - [x] Part A: Income, Expenses and Cash pages
