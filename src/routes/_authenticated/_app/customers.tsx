@@ -1,8 +1,15 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Users } from "lucide-react";
-import { ComingSoon } from "@/components/shell/ComingSoon";
+import { PartyPage } from "@/components/ledger/PartyPage";
+import { validatePartySearch } from "@/lib/party-search";
 
 export const Route = createFileRoute("/_authenticated/_app/customers")({
+  validateSearch: validatePartySearch,
   head: () => ({ meta: [{ title: "Customers — ApnaHisab" }, { name: "robots", content: "noindex" }] }),
-  component: () => <ComingSoon icon={Users} />,
+  component: CustomersPage,
 });
+
+function CustomersPage() {
+  const search = Route.useSearch();
+  const navigate = Route.useNavigate();
+  return <PartyPage kind="customer" search={search} onSearch={(patch, opts) => void navigate({ to: ".", search: (prev) => ({ ...prev, ...patch }), replace: opts?.replace ?? true })} />;
+}

@@ -1,10 +1,13 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import en from "@/i18n/en.json";
 import ur from "@/i18n/ur.json";
+import enParties from "@/i18n/parties.en.json";
+import urParties from "@/i18n/parties.ur.json";
 
 export type Lang = "en" | "ur";
 export type Theme = "light" | "dark";
-const dicts: Record<Lang, unknown> = { en, ur };
+// The Customers and Suppliers screens keep their text in parties.*.json (namespace "parties") so edits to en.json and ur.json never collide.
+const dicts: Record<Lang, unknown> = { en: { ...en, parties: enParties }, ur: { ...ur, parties: urParties } };
 
 function lookup(dict: unknown, key: string): string | undefined {
   let cur: unknown = dict;
