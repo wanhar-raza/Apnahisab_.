@@ -1,8 +1,11 @@
 # Roadmap
 
-## Notebook server functions
+## Notebook
 - [x] Authenticated Roman Urdu audio transcription and validated entry extraction
-- [x] Confirm compilation; no screens, schema changes, or tests
+- [ ] Notebook list, filters and grouped entry cards
+- [ ] Typed and dictated entries with editable persisted drafts
+- [ ] Customer matching and Save mapping into the ledger
+- [ ] Microphone recording and friendly AI/offline errors
 
 ## Step 2
 - [x] Hisab rules, data hooks, forms, history log (done)
@@ -13,4 +16,4 @@
 - [ ] Dashboard cards with real numbers — waits on the user
 
 ## Later steps (wait for "next")
-- Transactions, Reports, Notebook, Settings
+- Transactions, Reports, Settings

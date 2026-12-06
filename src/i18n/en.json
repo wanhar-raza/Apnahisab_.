@@ -337,5 +337,68 @@
       "on_time": "Paid {onTime} of {finished} udhar on time",
       "new": "Only {finished} udhar finished so far"
     }
+  },
+  "notebook": {
+    "title": "Notebook",
+    "subtitle": "Bol kar likho, ya type karo",
+    "listHint": "Review drafts before anything enters your ledger.",
+    "speak": "Speak",
+    "startRecording": "Start recording",
+    "stopRecording": "Stop recording",
+    "recording": "Listening…",
+    "transcribing": "Transcribing…",
+    "typeEntry": "Type entry",
+    "typeTitle": "Type in Roman Urdu",
+    "typeSub": "Write what happened and turn it into editable drafts.",
+    "textLabel": "Your note",
+    "textPlaceholder": "e.g. Ali ko paanch hazaar udhar diya, 2 hafte baad dega",
+    "privacyHint": "Only this note and today's date are sent to AI. Your ledger and customer list are not sent.",
+    "extract": "Make draft entries",
+    "reviewTitle": "Review drafts",
+    "reviewSub": "Check every yellow label and correct anything uncertain.",
+    "draftHint": "These are only Notebook drafts. Nothing enters your ledger until you tap Save.",
+    "uncertain": "Check",
+    "customerName": "Customer name",
+    "customerPlaceholder": "Customer name, if any",
+    "matchedCustomer": "Existing customer match",
+    "noMatch": "No matching customer",
+    "addCustomer": "Add new customer",
+    "customerAdded": "{name} added as a customer",
+    "customerRequired": "Choose or add a customer for this entry",
+    "saved": "{amount} saved to the ledger",
+    "discard": "Discard",
+    "discarded": "Draft discarded",
+    "reviewDraft": "Review draft",
+    "drafts": "Drafts",
+    "noCustomer": "No customer",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "emptyTitle": "Your Notebook is empty",
+    "emptyText": "Speak or type a sale, udhar, payment or expense in Roman Urdu.",
+    "searchPlaceholder": "Search by customer name",
+    "types": {
+      "udhar_diya": "Udhar diya",
+      "paisa_mila": "Paisa mila",
+      "sale": "Sale",
+      "kharcha": "Kharcha"
+    },
+    "status": {
+      "saved": "Saved to ledger",
+      "draft": "Draft"
+    },
+    "errors": {
+      "emptyText": "Type or speak a note first.",
+      "offline": "You are offline. Reconnect and try again, or type your note.",
+      "paymentRequired": "AI credits are needed for Notebook. Add credits or try again later.",
+      "rateLimited": "Notebook AI is busy right now. Please wait a moment and try again.",
+      "unavailable": "Notebook AI is unavailable right now. Please try again.",
+      "nothingUnderstood": "We could not find an entry in that note. Add a name, amount and what happened, then try again.",
+      "nothingHeard": "We could not understand any speech. Try again or type your note.",
+      "draftCreateFailed": "The drafts could not be saved. Please try again.",
+      "micBlocked": "Microphone access is blocked. Allow it in your browser, or type your note.",
+      "micUnsupported": "This browser cannot record audio. Please type your note instead.",
+      "micFailed": "The microphone could not record. Please try again or type your note.",
+      "audioTooLarge": "That recording is too long. Keep it under 25 MB and try again."
+    }
   }
 }
