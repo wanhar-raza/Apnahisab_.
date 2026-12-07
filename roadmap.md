@@ -18,4 +18,5 @@
 
 ## Later steps (wait for "next")
 - [x] Transactions
-- Reports, Settings
+- [x] Settings: business profile, categories, preferences, CSV exports, account and confirmed soft deletion
+- Reports
