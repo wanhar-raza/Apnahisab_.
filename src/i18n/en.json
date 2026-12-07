@@ -169,6 +169,23 @@
     "quickActions": "Quick actions",
     "getStarted": "Get started",
     "getStartedSub": "Finish these to get the most from ApnaHisab",
+    "fromDate": "From date",
+    "toDate": "To date",
+    "invalidRange": "Choose an end date on or after the start date.",
+    "completed": "Completed",
+    "lastSixMonths": "Last 6 months",
+    "selectedPeriod": "Selected period",
+    "uncategorized": "Uncategorized",
+    "overdue": "Overdue",
+    "pending": "Pending",
+    "unpaid": "Unpaid",
+    "types": {
+      "income": "Income",
+      "expense": "Expense",
+      "customerPayment": "Customer payment",
+      "supplierPayment": "Supplier payment",
+      "adjustment": "Cash adjustment"
+    },
     "gs": {
       "income": "Add first income",
       "expense": "Add first expense",

@@ -169,6 +169,23 @@
     "quickActions": "فوری کام",
     "getStarted": "شروع کریں",
     "getStartedSub": "اپنا حساب کا پورا فائدہ اٹھانے کے لیے یہ مکمل کریں",
+    "fromDate": "شروع کی تاریخ",
+    "toDate": "آخری تاریخ",
+    "invalidRange": "آخری تاریخ شروع کی تاریخ کے برابر یا بعد کی منتخب کریں۔",
+    "completed": "مکمل",
+    "lastSixMonths": "گزشتہ ۶ ماہ",
+    "selectedPeriod": "منتخب مدت",
+    "uncategorized": "بغیر قسم",
+    "overdue": "مدت گزر گئی",
+    "pending": "وصولی باقی",
+    "unpaid": "ادائیگی باقی",
+    "types": {
+      "income": "آمدنی",
+      "expense": "خرچہ",
+      "customerPayment": "گاہک کی ادائیگی",
+      "supplierPayment": "سپلائر کو ادائیگی",
+      "adjustment": "نقدی کی درستی"
+    },
     "gs": {
       "income": "پہلی آمدنی شامل کریں",
       "expense": "پہلا خرچہ شامل کریں",
