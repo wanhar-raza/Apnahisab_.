@@ -17,4 +17,5 @@
 - [ ] Dashboard cards with real numbers — waits on the user
 
 ## Later steps (wait for "next")
-- Transactions, Reports, Settings
+- [x] Transactions
+- Reports, Settings

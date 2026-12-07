@@ -417,5 +417,43 @@
       "micFailed": "The microphone could not record. Please try again or type your note.",
       "audioTooLarge": "That recording is too long. Keep it under 25 MB and try again."
     }
+  },
+  "transactions": {
+    "title": "Transactions",
+    "sub": "Every record in one place",
+    "searchPh": "Search description or party name",
+    "party": "Customer or supplier",
+    "allParties": "All customers and suppliers",
+    "customers": "Customers",
+    "suppliers": "Suppliers",
+    "minAmount": "Minimum amount",
+    "maxAmount": "Maximum amount",
+    "totalRecords": "Records",
+    "moneyIn": "Money in",
+    "moneyOut": "Money out",
+    "emptyTitle": "No transactions yet",
+    "emptyText": "Your income, expenses, payments and cash adjustments will appear here.",
+    "openRecord": "Open {description}",
+    "detailTitle": "Transaction details",
+    "detailSub": "Record information and change history",
+    "history": "Record history",
+    "noHistory": "No history has been recorded for this record.",
+    "historyError": "Could not load the record history.",
+    "createdAt": "Created at",
+    "recordId": "Record ID",
+    "notProvided": "Not provided",
+    "types": {
+      "income": "Income",
+      "expense": "Expense",
+      "customerPayment": "Customer payment",
+      "supplierPayment": "Supplier payment",
+      "adjustment": "Cash adjustment"
+    },
+    "audit": {
+      "created": "Created",
+      "updated": "Updated",
+      "deleted": "Deleted",
+      "restored": "Restored"
+    }
   }
 }
