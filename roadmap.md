@@ -1,6 +1,7 @@
 # Roadmap
 
 ## Notebook
+- [x] Repair the Notebook client/server import boundary and verify compilation
 - [x] Authenticated Roman Urdu audio transcription and validated entry extraction
 - [ ] Notebook list, filters and grouped entry cards
 - [ ] Typed and dictated entries with editable persisted drafts

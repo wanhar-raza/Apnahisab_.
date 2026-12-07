@@ -4,7 +4,15 @@ import { validatePartySearch } from "@/lib/party-search";
 
 export const Route = createFileRoute("/_authenticated/_app/customers")({
   validateSearch: validatePartySearch,
-  head: () => ({ meta: [{ title: "Customers — ApnaHisab" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [
+    { title: "Customers — ApnaHisab" },
+    { name: "description", content: "Manage customer udhar, balances and payment history in ApnaHisab." },
+    { name: "robots", content: "noindex" },
+    { property: "og:title", content: "Customers — ApnaHisab" },
+    { property: "og:description", content: "Manage customer udhar, balances and payment history in ApnaHisab." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary" },
+  ] }),
   component: CustomersPage,
 });
 

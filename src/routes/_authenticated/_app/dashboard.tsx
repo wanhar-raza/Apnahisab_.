@@ -9,7 +9,15 @@ import { formatPKR } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/_authenticated/_app/dashboard")({
-  head: () => ({ meta: [{ title: "Dashboard — ApnaHisab" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [
+    { title: "Dashboard — ApnaHisab" },
+    { name: "description", content: "View your business overview, cash and bookkeeping shortcuts in ApnaHisab." },
+    { name: "robots", content: "noindex" },
+    { property: "og:title", content: "Dashboard — ApnaHisab" },
+    { property: "og:description", content: "View your business overview, cash and bookkeeping shortcuts in ApnaHisab." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary" },
+  ] }),
   component: Dashboard,
 });
 

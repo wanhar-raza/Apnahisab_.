@@ -13,7 +13,15 @@ import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/_authenticated/_app/cash")({
   validateSearch: validateListSearch,
-  head: () => ({ meta: [{ title: "Cash — ApnaHisab" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [
+    { title: "Cash — ApnaHisab" },
+    { name: "description", content: "View cash in hand, cash movements and adjustments in ApnaHisab." },
+    { name: "robots", content: "noindex" },
+    { property: "og:title", content: "Cash — ApnaHisab" },
+    { property: "og:description", content: "View cash in hand, cash movements and adjustments in ApnaHisab." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary" },
+  ] }),
   component: CashPage,
 });
 

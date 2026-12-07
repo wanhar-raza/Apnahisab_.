@@ -1,7 +1,7 @@
 import {
   extractEntries as extractEntriesRPC,
   transcribeAudio as transcribeAudioRPC,
-} from "@/server/notebook";
+} from "./notebook.functions";
 
 export const NOTEBOOK_TYPES = ["udhar_diya", "paisa_mila", "sale", "kharcha"] as const;
 export type NotebookType = (typeof NOTEBOOK_TYPES)[number];

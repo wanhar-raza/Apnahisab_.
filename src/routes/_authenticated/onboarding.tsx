@@ -13,7 +13,15 @@ import { rememberBusiness } from "@/lib/business";
 import { cn } from "@/lib/utils";
 
 export const Route = createFileRoute("/_authenticated/onboarding")({
-  head: () => ({ meta: [{ title: "Set up your business — ApnaHisab" }, { name: "robots", content: "noindex" }] }),
+  head: () => ({ meta: [
+    { title: "Set up your business — ApnaHisab" },
+    { name: "description", content: "Set up your business details and opening cash in ApnaHisab." },
+    { name: "robots", content: "noindex" },
+    { property: "og:title", content: "Set up your business — ApnaHisab" },
+    { property: "og:description", content: "Set up your business details and opening cash in ApnaHisab." },
+    { property: "og:type", content: "website" },
+    { name: "twitter:card", content: "summary" },
+  ] }),
   component: Onboarding,
 });
 
