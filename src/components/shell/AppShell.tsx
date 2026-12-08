@@ -68,7 +68,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   return (
     <div className="min-h-screen bg-background">
       {/* Sidebar: icon rail on tablet, full on desktop */}
-      <aside className="fixed inset-y-0 start-0 z-30 hidden w-[72px] flex-col bg-sidebar text-sidebar-foreground md:flex lg:w-[260px]">
+      <aside className="fixed inset-y-0 start-0 z-30 hidden w-[72px] flex-col bg-sidebar text-sidebar-foreground md:flex lg:w-[260px] print:hidden">
         <div className="flex h-16 items-center gap-3 px-4 lg:px-5">
           <LogoIcon className="size-10 shrink-0" />
           <span className="hidden lg:inline"><Wordmark /></span>
@@ -108,8 +108,8 @@ export function AppShell({ children }: { children: ReactNode }) {
         </div>
       </aside>
 
-      <div className="md:ps-[72px] lg:ps-[260px]">
-        <header className="sticky top-0 z-20 flex h-16 items-center gap-2 border-b border-border bg-background/85 px-4 backdrop-blur-md lg:px-8">
+      <div className="md:ps-[72px] lg:ps-[260px] print:ps-0">
+        <header className="sticky top-0 z-20 flex h-16 items-center gap-2 border-b border-border bg-background/85 px-4 backdrop-blur-md lg:px-8 print:hidden">
           <LogoIcon className="size-9 md:hidden" />
           <h1 className="min-w-0 flex-1 truncate text-lg font-semibold text-forest dark:text-foreground">{title}</h1>
           <LangToggle />
@@ -127,11 +127,11 @@ export function AppShell({ children }: { children: ReactNode }) {
           </DropdownMenu>
         </header>
 
-        <main className="mx-auto w-full max-w-7xl px-4 pb-28 pt-5 md:pb-10 lg:px-8">{children}</main>
+        <main className="mx-auto w-full max-w-7xl px-4 pb-28 pt-5 md:pb-10 lg:px-8 print:max-w-none print:p-0">{children}</main>
       </div>
 
       {/* Mobile tab bar */}
-      <nav aria-label={t("nav.menu")} className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-border bg-card pb-[env(safe-area-inset-bottom)] md:hidden">
+      <nav aria-label={t("nav.menu")} className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-border bg-card pb-[env(safe-area-inset-bottom)] md:hidden print:hidden">
         {tabs.map((tab) => {
           const active = current?.to === tab.to;
           return (
@@ -151,7 +151,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         type="button"
         onClick={() => setPlusOpen(true)}
         aria-label={t("shell.quickAdd")}
-        className="fixed bottom-20 end-4 z-30 inline-flex size-14 items-center justify-center rounded-full bg-gradient-primary text-white shadow-soft transition-transform active:scale-95 md:hidden"
+        className="fixed bottom-20 end-4 z-30 inline-flex size-14 items-center justify-center rounded-full bg-gradient-primary text-white shadow-soft transition-transform active:scale-95 md:hidden print:hidden"
       >
         <Plus className="size-7" />
       </button>

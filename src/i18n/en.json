@@ -456,6 +456,66 @@
       "restored": "Restored"
     }
   },
+  "reports": {
+    "title": "Reports",
+    "subtitle": "Clear answers about your profit, spending and customer dues.",
+    "open": "View report",
+    "back": "Back to reports",
+    "period": "Report period",
+    "from": "From date",
+    "to": "To date",
+    "asOf": "As of {date}",
+    "export": "Export CSV",
+    "print": "Save as PDF",
+    "income": "Income",
+    "expense": "Expenses",
+    "amount": "Amount",
+    "category": "Category",
+    "section": "Section",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "netResult": "Net result",
+    "netProfit": "Net profit",
+    "netLoss": "Net loss",
+    "incomeVsExpenses": "Income vs expenses",
+    "totalExpenses": "Total expenses",
+    "categories": "Categories used",
+    "largestCategory": "Largest category",
+    "share": "Share",
+    "customer": "Customer",
+    "totalReceivable": "Total receivable",
+    "totalOverdue": "Total overdue",
+    "uncategorized": "Uncategorized",
+    "invalidRange": "Choose an end date on or after the start date.",
+    "emptyTitle": "Nothing to report for this period",
+    "emptyText": "Try another period, or add income, expenses or customer udhar first.",
+    "profitNote": "Profit is not the same as cash in hand. Udhar income and unpaid expenses are included here before the money moves.",
+    "periods": {
+      "today": "Today",
+      "week": "This week",
+      "month": "This month",
+      "year": "This year",
+      "custom": "Custom range"
+    },
+    "buckets": {
+      "notDue": "Not due",
+      "days1to30": "1–30 days",
+      "days31to60": "31–60 days",
+      "over60": "Over 60 days"
+    },
+    "pnl": {
+      "title": "Profit and Loss",
+      "description": "See what you earned, what you spent and the net result."
+    },
+    "expenses": {
+      "title": "Expense summary by category",
+      "description": "Understand where your business money was spent."
+    },
+    "aging": {
+      "title": "Customer receivables aging",
+      "description": "See which customer dues are current or overdue, and by how long."
+    }
+  },
   "settings": {
     "types": {
       "shop": "Shop",

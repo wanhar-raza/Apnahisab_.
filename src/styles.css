@@ -232,3 +232,15 @@ html[lang="ur"] h3 {
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: 1ms !important; transition-duration: 1ms !important; }
 }
+
+@media print {
+  @page { size: A4; margin: 12mm; }
+  html, body, #root { background: white !important; }
+  .print-report, .print-report * { color: black !important; box-shadow: none !important; text-shadow: none !important; }
+  .print-report section, .print-report [class*="bg-card"], .print-report [class*="bg-muted"] { background: white !important; border-color: #999 !important; }
+  .print-report table { width: 100% !important; min-width: 0 !important; border-collapse: collapse; }
+  .print-report tr { break-inside: avoid; }
+  .print-report thead { display: table-header-group; }
+  .print-report tfoot { display: table-row-group; }
+  .print-report svg { max-width: 100%; }
+}

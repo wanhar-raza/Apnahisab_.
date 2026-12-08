@@ -19,4 +19,4 @@
 ## Later steps (wait for "next")
 - [x] Transactions
 - [x] Settings: business profile, categories, preferences, CSV exports, account and confirmed soft deletion
-- Reports
+- [x] Reports: profit and loss, expense categories, receivables aging, CSV and print/PDF
